@@ -11,8 +11,7 @@ describe('MainContent', () => {
   it('should render a button', () => {
     render(<MainContent />);
 
-    // Intentionally broken: there is no link, so this test fails
-    expect(screen.getByRole('link')).toBeInTheDocument();
+    expect(screen.getByRole('button')).toBeInTheDocument();
   });
 
   it('should show the help area after clicking the button', async () => {
